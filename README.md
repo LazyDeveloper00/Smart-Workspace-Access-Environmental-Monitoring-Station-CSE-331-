@@ -1,5 +1,6 @@
 # Smart-Workspace-Access-Environmental-Monitoring-Station-CSE-331-
 A dual-MCU desktop security &amp; environmental node (RP2040 + ESP32) featuring mmWave presence-based auto-lock, contactless RFID PC unlocking, live OLED telemetry, and Telegram alerts.
+Used Arduino IDE to push code to microcontrollers
 Components used:
 1. Microcontrollers:
   Raspberry Pi Pico / Pico H (RP2040): Primary MCU handling sensors, OLED, buzzer, state machine logic, and USB HID keyboard emulation.
